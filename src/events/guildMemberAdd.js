@@ -54,9 +54,10 @@ export default {
                 } else {
                     const embed = new EmbedBuilder()
                         .setColor(welcomeConfig.welcomeEmbed?.color || getColor('success'))
-                        .setTitle(embedTitle)
+                        .setTitle('🎉 WELCOME TO ORYNMC SERVER!')
                         .setDescription(welcomeMessage)
-                        .setThumbnail(user.displayAvatarURL())
+                        .setThumbnail(user.displayAvatarURL({ extension: 'png', size: 512 }))
+.setImage(user.displayAvatarURL({ extension: 'png', size: 512 }))
                         .addFields(
                             { name: 'User', value: `${user.tag} (${user.id})`, inline: true },
                             { name: 'Member Count', value: guild.memberCount.toString(), inline: true }
